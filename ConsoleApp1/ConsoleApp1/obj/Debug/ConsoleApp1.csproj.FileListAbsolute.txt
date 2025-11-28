@@ -1,0 +1,8 @@
+Z:\2025-2026\2 курс\110ИС\дамир\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+Z:\2025-2026\2 курс\110ИС\дамир\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+Z:\2025-2026\2 курс\110ИС\дамир\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+Z:\2025-2026\2 курс\110ИС\дамир\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+Z:\2025-2026\2 курс\110ИС\дамир\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.SuggestedBindingRedirects.cache
+Z:\2025-2026\2 курс\110ИС\дамир\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+Z:\2025-2026\2 курс\110ИС\дамир\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+Z:\2025-2026\2 курс\110ИС\дамир\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

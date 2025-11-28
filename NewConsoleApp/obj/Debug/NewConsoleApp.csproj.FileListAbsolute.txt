@@ -1,0 +1,7 @@
+Z:\2025-2026\2 курс\110ИС\дамир\NewConsoleApp\bin\Debug\NewConsoleApp.exe.config
+Z:\2025-2026\2 курс\110ИС\дамир\NewConsoleApp\bin\Debug\NewConsoleApp.exe
+Z:\2025-2026\2 курс\110ИС\дамир\NewConsoleApp\bin\Debug\NewConsoleApp.pdb
+Z:\2025-2026\2 курс\110ИС\дамир\NewConsoleApp\obj\Debug\NewConsoleApp.csproj.AssemblyReference.cache
+Z:\2025-2026\2 курс\110ИС\дамир\NewConsoleApp\obj\Debug\NewConsoleApp.csproj.CoreCompileInputs.cache
+Z:\2025-2026\2 курс\110ИС\дамир\NewConsoleApp\obj\Debug\NewConsoleApp.exe
+Z:\2025-2026\2 курс\110ИС\дамир\NewConsoleApp\obj\Debug\NewConsoleApp.pdb
